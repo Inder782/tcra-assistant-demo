@@ -4,32 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>TCRA Research Assistant (demo)</title>
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=mxzxx8k9">
+<meta name="theme-color" content="#072418">
+<title>Tortoise Capital Research Assistant (demo)</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=mxzyjoe0">
 </head>
 <body>
 <header>
-  <h1>TCRA Research Assistant</h1>
-  <p class="demo">Demo for review by Tortoise Capital. Not the official website. Content is a draft and has not been approved.</p>
+  <div class="brand">
+    <img src="assets/mascot-sm.webp" alt="" width="66" height="35">
+    <span class="name">Tortoise <b>Capital</b><small>Research Analyst</small></span>
+  </div>
+  <span class="registration">SEBI Reg. No. INH000030445</span>
 </header>
 <main>
-  <p id="notice"></p>
-  <div id="log" role="log" aria-live="polite"></div>
-  <div id="suggestions" aria-label="Suggested questions"></div>
+  <div class="column">
+    <div class="hero">
+      <img src="assets/mascot.webp" alt="" width="1033" height="546">
+      <h1>Steady answers, <em>before you decide.</em></h1>
+    </div>
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="suggestions" role="group" aria-label="Suggested questions"></div>
+    <div class="notes">
+      <p id="notice"></p>
+      <p>Questions are answered on your device. This page does not save or send them.</p>
+    </div>
+  </div>
 </main>
 <footer>
   <form id="form">
     <label class="hidden" for="question">Your question</label>
     <input id="question" maxlength="400" autocomplete="off" placeholder="Ask about services, fees or joining">
-    <button id="send" disabled>Send</button>
+    <button id="send" disabled aria-label="Send">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+    </button>
   </form>
   <div class="tools">
     <span id="status" role="status"></span>
     <button id="ai" type="button" hidden>Turn on AI answers (about 1 GB, one time)</button>
   </div>
-  <p class="privacy">Questions are answered on your device. This page does not save or send them.</p>
+  <p class="risk">Investments in securities market are subject to market risks. Read all the related documents carefully before investing.</p>
+  <p class="demo">Demo for review. Not the official website. Content is a draft and has not been approved.</p>
 </footer>
-<script type="module" src="app.js?v=mxzxx8k9"></script>
+<script type="module" src="app.js?v=mxzyjoe0"></script>
 </body>
 </html>
