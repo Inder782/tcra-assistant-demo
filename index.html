@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TCRA Research Assistant (demo)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>TCRA Research Assistant</h1>
+  <p class="demo">Demo for review by Tortoise Capital. Not the official website. Content is a draft and has not been approved.</p>
+</header>
+<main>
+  <p id="notice"></p>
+  <div id="log" role="log" aria-live="polite"></div>
+  <div id="suggestions" aria-label="Suggested questions"></div>
+</main>
+<footer>
+  <form id="form">
+    <label class="hidden" for="question">Your question</label>
+    <input id="question" maxlength="400" autocomplete="off" placeholder="Ask about services, fees or joining">
+    <button id="send" disabled>Send</button>
+  </form>
+  <div class="tools">
+    <span id="status" role="status"></span>
+    <button id="ai" type="button" hidden>Turn on AI answers (about 1 GB, one time)</button>
+  </div>
+  <p class="privacy">Questions are answered on your device. This page does not save or send them.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
